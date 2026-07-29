@@ -1,2 +1,1 @@
-# rsdkv4-descompilation-open-source-
-Open source of the rsdkv4 
+		README 	PLEASE SEND THIS ALL TO GET IS A OPEN SOURCE THANKS YOU
